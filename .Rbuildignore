@@ -5,7 +5,6 @@
 ^rootWishartHD_.*\.tar\.gz$
 ^rootWishartHD\.Rcheck$
 ^build$
-^inst/doc$
 ^diag_cache$
 ^diag_figs$
 ^bench_cache$
