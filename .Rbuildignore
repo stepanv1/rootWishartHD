@@ -2,9 +2,9 @@
 ^\.github$
 ^.*\.Rproj$
 ^\.Rproj\.user$
+^cran-comments\.md$
 ^rootWishartHD_.*\.tar\.gz$
 ^rootWishartHD\.Rcheck$
-^build$
 ^diag_cache$
 ^diag_figs$
 ^bench_cache$

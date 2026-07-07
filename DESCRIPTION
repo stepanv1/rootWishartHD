@@ -1,7 +1,7 @@
 Package: rootWishartHD
 Type: Package
 Title: Exact and Log-Scale Tail Probabilities for Roy's Largest Root
-Version: 0.95.1
+Version: 0.95.2
 Authors@R: c(
   person("Stepan", "Grinek", role = c("aut","cre"),
          email = "stepan.grinek@jax.org"),
