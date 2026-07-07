@@ -1,0 +1,16 @@
+# Generated for rootWishartHD CRAN-safe API
+
+export(doubleWishart)
+export(doubleWishart_scaled)
+export(doubleWishart_log)
+export(doubleWishart_pvalue)
+export(doubleWishart_qalpha)
+export(doubleWishart_robustPfaffians)
+export(singleWishart_cdf)
+export(singleWishart_log)
+export(singleWishart_pvalue)
+export(singleWishart_qalpha)
+export(rootWishartHD_mpfr_enabled)
+import(Rcpp)
+importFrom(stats,pnorm)
+useDynLib(rootWishartHD, .registration = TRUE)

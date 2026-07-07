@@ -1,0 +1,16 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.tar.gz
+*.Rcheck/
+build/
+inst/doc/
+src/*.o
+src/*.so
+src/*.dll
+src/*.dylib
+diag_cache/
+diag_figs/
+bench_cache/
+.DS_Store
